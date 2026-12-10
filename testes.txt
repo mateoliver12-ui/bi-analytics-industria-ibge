@@ -1,6 +1,0 @@
-...
-----------------------------------------------------------------------
-Ran 3 tests in 0.102s
-
-OK
-Painel revisado: /tmp/tmpn80v3lci/painel.html | backup local: /tmp/tmpn80v3lci/painel.html.bak
